@@ -2,3 +2,4 @@
 This page provides a detailed overview over the renpyper framework.
 
 - [[Traits|Traits]]
+- [[Flags|Flags]]
