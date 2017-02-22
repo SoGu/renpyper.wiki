@@ -7,11 +7,11 @@ A Trait describes one personality aspect of a character using an integer value. 
 ## Creating a Trait object
 A trait object is created by calling the constructor:
 
-    $ a = Trait()
+    $ a = RenpyperTrait()
 
 If you want to create a global trait that every character has, you should add the Trait to the global trait dictionary:
 
-    $ global_traits['trust'] = Trait()
+    $ global_traits['trust'] = RenpyperTrait()
 
 This creates a Trait object and places it into the global dictionary for Traits. This dictionary is deep copied into every RenpyperCharacter that is created afterwards. So if you want to make a personality model, make sure to place a RenpyperCharacter definition _after_ you have added all traits to global_traits.
 
@@ -27,7 +27,7 @@ A trait object takes the following optional parameters on creation:
 
 An example creation of a Trait could look like:
 
-    $ global_traits['angryness'] = Trait(top = 1000, bottom = 0, topName = 'angry', bottomName = 'calm')
+    $ global_traits['angryness'] = RenpyperTrait(top = 1000, bottom = 0, topName = 'angry', bottomName = 'calm')
 
 ## Interacting with Traits
 ### Getting the current Trait value
