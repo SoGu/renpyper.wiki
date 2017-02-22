@@ -10,6 +10,6 @@ Everything that renpyper offers can also be achieved with Ren'Py itself, however
 
 A small tutorial will follow.
 
-An exhaustive documentation will follow.
+If you want to have a closer look into the renpyper API, please consult the [[Documentation|Documentation]].
 
 A small demo game will also follow.
