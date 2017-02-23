@@ -82,6 +82,8 @@ If a linear approach is not the perfect solution for your system, then you may c
         def incdecLinear(var, val):
             return var + val
 
+The `val` variable is the current value of the Trait, the `var` variable is the value for incrementing the Trait.
+
 You may want to write your own function that converges towards the top and bottom values, making changes in the middle of the range bigger and changes on the edges smaller.
 
 There is currently no way to explicitely get the top and bottom values as parameters, but this feature is planned for the future.
