@@ -74,3 +74,26 @@ An example way of using those could be:
     else:
         $ montysMood = monty.trait('angryness').bottomName()
     "Monty looked [montysMood] while saying this."
+
+### Writing a custom increment function
+If a linear approach is not the perfect solution for your system, then you may consider writing your own increment function. The custom (linear) increment implementation looks like:
+
+    python:
+        def incdecLinear(var, val):
+            return var + val
+
+You may want to write your own function that converges towards the top and bottom values, making changes in the middle of the range bigger and changes on the edges smaller.
+
+There is currently no way to explicitely get the top and bottom values as parameters, but this feature is planned for the future.
+
+If you want to have an increment function that makes smaller steps, but also works linearly, you could write a function like:
+
+    python:
+        def incHalfValue(var, val):
+            return val + math.floor(var/2)
+
+And then you can plug the function into a Trait like this:
+
+    $ a = RenpyperTrait(mode = RENPYPER_MANUAL, incdec = incHalfValue)
+
+Calling the function `inc()` on this trait will now use your custom increment function.
