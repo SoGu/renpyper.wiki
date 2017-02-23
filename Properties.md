@@ -24,7 +24,7 @@ A RenpyperProperty takes only one optional parameter: the property value:
 
 An example Property creation could look like:
 
-    $ global_properties['eye color'] = RenpyperProperty('dark')
+    $ global_properties['eye color'] = RenpyperProperty(prop = 'dark')
 
 This would give every character that is created afterwards dark eyes, if you forget to give them a more expressive eye color when defining the character.
 
