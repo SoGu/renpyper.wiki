@@ -84,6 +84,17 @@ The parameters this function must take:
 - `talent`: The higher the talent, the faster this character learns.
 - `base`: The higher the base number, the faster this ability is learned. Should almost always be added to `talent` so these two numbers can form some kind of learning speed.
 
+### Setting and getting `base` and `talent` values
+To get the `base` value, use `getBase()`.
+To get the `talent` value, use `getTalent()`.
+
+You should not set the base value after creating an object, it should be common to all characters and only depend on the ability itself, so there is no setBase function.
+
+To set the `talent` value, use `setTalent()`. This function is best used when defining a character right next to the `setValue()` function, because those two values define a character's ability trait: the raw ability and the talent to learn that ability.
+
+Parameters:
+- `talent` (required): integer value.
+
 ### Writing a custom influence function
 If you want to write your own custom influence function, you have to give your Abilities the name to a RenpyperCharacter so it can find this character in the `global_characters` dictionary. This is because if you want to make an Ability depend on other personality aspects of that character, the Ability has to know to which character it belongs. This may look like this:
 
