@@ -10,6 +10,7 @@ This page provides a detailed overview over the renpyper framework.
 - [[Properties|Properties]]
 - [[Moods|Moods]]
 - [[Abilities|Abilities]]
+- [[Role Systems|Role Systems]]
 
 ## Characters
 - [[Characters|Characters]]
