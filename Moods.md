@@ -59,6 +59,10 @@ Setting a RenpyperCharacter's tiredness to a specific value could look like:
 
     $ sarah.mood('tiredness').set(0)
 
+A RenpyperCharacter adds a shortcut to achieve the same thing by providing the `setMood()` function. The following line is equivalent to the line above:
+
+    $ sarah.setMood('tiredness', 0)
+
 ### Changing a Mood's value
 To smoothly change a Mood's value within a game, use the `inc()` function. To increase the value use a positive integer, to decrease it use a negative integer.
 The function takes care to never let the Trait value to become greater than `top` or smaller than `bottom`.
@@ -69,6 +73,10 @@ Parameters:
 If a RenpyperCharacter sleeps and her tiredness decreases because of that, you may do something like:
 
     $ Maria.mood('tiredness').inc(-1000)
+
+A RenpyperCharacter adds a shortcut to achieve the same thing by providing the `incMood()` function. The following line is equivalent to the line above:
+
+    $ Maria.incMood('tiredness', -1000)
 
 ### Get bottom and top names
 Use the functions `topName()` or `getTopName()` for retrieving the topName and `bottomName()` or `getBottomName()` for retrieving the bottomName.
