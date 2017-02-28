@@ -39,7 +39,6 @@ Asking a RenpyperCharacter how good he is in playing chess could look like:
 
     $ a = Perry.ability('chess').get()
 
-
 A RenpyperCharacter adds a shortcut to achieve the same thing by providing the `getAbility()` function. The following line is equivalent to the line above:
 
     $ a = Perry.getAbility('chess')
@@ -55,9 +54,13 @@ Setting a RenpyperCharacter's Ice Hockey skill could look like:
 
     $ Larry.ability('icehockey').set(56)
 
+A RenpyperCharacter adds a shortcut to achieve the same thing by providing the `setAbility()` and `setAb()` functions. The following line is equivalent to the line above:
+
+    $ Larry.setAbility('icehockey', 56)
+
 ### Changing an Ability's value
 To smoothly change an Ability's value within a game, use the `learn()` function (`inc()` still works and does exactly the same, though). To increase the value use a positive integer, to decrease it use a negative integer as parameter.
-The function takes care to never let the Ability _raw value_ to become greater than `top` or smaller than `bottom` (a call to `get()` may give a value that is not within that range, though).
+The function takes care to never let the Ability _raw value_ become greater than `top` or smaller than `bottom` (a call to `get()` may give a value that is not within that range, though).
 
 Parameters:
 - `var` (required): This is the value that is passed to the `incdec` function. When using `incdecLinearAbility`, this is the value by which the Ability's value gets increased or decreased.
@@ -66,6 +69,9 @@ If a character learns to dance because of a lesson, you may do something like:
 
     $ Laura.ability('dance').learn(5)
 
+A RenpyperCharacter adds a shortcut to achieve the same thing by providing the `learn()` function. The following line is equivalent to the line above:
+
+    $ Laura.learn('dance', 5)
 
 ### Get bottom and top names
 Use the functions `topName()` or `getTopName()` for retrieving the topName and `bottomName()` or `getBottomName()` for retrieving the bottomName.
@@ -94,6 +100,8 @@ To set the `talent` value, use `setTalent()`. This function is best used when de
 
 Parameters:
 - `talent` (required): integer value.
+
+A RenpyperCharacter adds a shortcut to get and set the talent value with its `setTalent()` and `getTalent()` functions.
 
 ### Writing a custom influence function
 If you want to write your own custom influence function, you have to give your Abilities the name to a RenpyperCharacter so it can find this character in the `global_characters` dictionary. This is because if you want to make an Ability depend on other personality aspects of that character, the Ability has to know to which character it belongs. This may look like this:
