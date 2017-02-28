@@ -48,6 +48,10 @@ After Caroline was travelling to mars, you could do the following:
 
     $ caroline.flag('was on mars').set(True)
 
+A RenpyperCharacter adds a shortcut to achieve the same thing by providing the `setFlag()` function. The following line is equivalent to the line above:
+
+    $ caroline.setFlag('was on mars', True)
+
 As a shortcut `set()` is equivalent to `set(True)` and `unset()` is equivalent to `set(False)`.
 
 ## Getting the Flag's name
