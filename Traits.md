@@ -52,6 +52,10 @@ Setting a RenpyperCharacter's angryness value could look like:
 
     $ Larry.trait('angryness').setValue(396)
 
+A RenpyperCharacter adds a shortcut to achieve the same thing by providing the `setTrait()` function. The following line is equivalent to the line above:
+
+    $ Larry.setTrait('angryness', 396)
+
 ### Changing a Trait's value
 To smoothly change a Trait's value within a game, use the `inc()` function. To increase the value use a positive integer, to decrease it use a negative integer.
 The function takes care to never let the Trait value to become greater than `top` or smaller than `bottom`.
@@ -61,7 +65,11 @@ Parameters:
 
 If a RenpyperCharacter learns to cope better with her fear from spiders, you may call something like:
 
-    $ Gretchen.trait('fear from spiders').inc(-30)
+    $ Gretchen.trait('fear of spiders').inc(-30)
+
+A RenpyperCharacter adds a shortcut to achieve the same thing by providing the `incTrait()` function. The following line is equivalent to the line above:
+
+    $ Gretchen.incTrait('fear of spiders', -30)
 
 ### Get bottom and top names
 Use the functions `topName()` or `getTopName()` for retrieving the topName and `bottomName()` or `getBottomName()` for retrieving the bottomName.
