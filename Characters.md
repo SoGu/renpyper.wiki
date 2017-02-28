@@ -64,6 +64,10 @@ For getting a trait value, use `getTrait()`.
 
     $ montysLazyness = monty.getTrait('lazyness')
 
+For setting a trait value, use `setTrait()`.
+
+    $ monty.setTrait('lazyness', 55)
+
 For getting a reference to the underlying RenpyperTrait object, use `trait()`.
 
     $ montysLazynessTrait = monty.trait('lazyness')
@@ -72,6 +76,10 @@ For getting a reference to the underlying RenpyperTrait object, use `trait()`.
 For getting a flag value, use `getFlag()`.
 
     $ wasMontyInJerusalem = monty.getFlag('was in Jerusalem')
+
+For setting a flag value, use `setFlag()` or `unsetFlag()`.
+
+    $ monty.setFlag('was in Jerusalem')
 
 For getting a reference to the underlying RenpyperFlag object, use `flag()`.
 
@@ -82,6 +90,10 @@ For getting a property value, use either `getProperty()` or `getProp()`.
 
     $ montysNickname = monty.getProp('nickname')
 
+For setting a property to a value, use `setProperty()` or `setProp()`.
+
+    $ monty.setProp('nickname', 'monty')
+
 For getting a reference to the underlying RenpyperProperty object, use `property()` or `prop()`.
 
     $ montysNicknameProperty = monty.property('nickname')
@@ -91,6 +103,22 @@ For getting an ability value, use either `getAbility()` or `getAb()`.
 
     $ montyBasketball = monty.getAb('basketball')
 
+For letting a character learn an ability, use `learn()`.
+
+    $ monty.learn('basketball', 3)
+
+For setting the ability's raw value, use `setAbility()` or `setAb()`.
+
+    $ monty.setAbility('basketball', 42)
+
+For getting a character's talent value, use `getTalent()`.
+
+    $ montysBasketballTalent = monty.getTalent("basketball")
+
+For setting a character's talent value, use `setTalent()`.
+
+    $ monty.setTalent('basketball', 0.3)
+
 For getting a reference to the underlying RenpyperAbility object, use `ability()` or `ab()`.
 
     $ montyBasketballAbility = monty.ab('baskelball')
@@ -99,6 +127,14 @@ For getting a reference to the underlying RenpyperAbility object, use `ability()
 For getting a mood value, use `getMood()`.
 
     $ montysTiredness = monty.getMood('tiredness')
+
+For setting a mood value, use `setMood()`.
+
+    $ monty.setMood('tiredness', 50)
+
+For increasing or decreasing a mood value, use `incMood()`.
+
+    $ monty.incMood('tiredness', 10)
 
 For getting a reference to the underlying RenpypyerMood object, use `mood()`.
 
