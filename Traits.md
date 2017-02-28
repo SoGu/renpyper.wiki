@@ -87,7 +87,7 @@ An example way of using those could be:
 If a linear approach is not the perfect solution for your system, then you may consider writing your own increment function. The custom (linear) increment implementation looks like:
 
     python:
-        def incdecLinear(var, val):
+        def incdecLinear(var, val, top, bottom):
             return var + val
 
 The `val` variable is the current value of the Trait, the `var` variable is the value for incrementing the Trait.
@@ -99,7 +99,7 @@ There is currently no way to explicitely get the top and bottom values as parame
 If you want to have an increment function that makes smaller steps, but also works linearly, you could write a function like:
 
     python:
-        def incHalfValue(var, val):
+        def incHalfValue(var, val, top, bottom):
             return val + math.floor(var/2)
 
 And then you can plug the function into a Trait like this:
