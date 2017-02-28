@@ -14,3 +14,6 @@ This page provides a detailed overview over the renpyper framework.
 
 ## Characters
 - [[Characters|Characters]]
+
+## Events
+- [[Events|Events]]
