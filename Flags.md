@@ -48,6 +48,8 @@ After Caroline was travelling to mars, you could do the following:
 
     $ caroline.flag('was on mars').set(True)
 
+As a shortcut `set()` is equivalent to `set(True)` and `unset()` is equivalent to `set(False)`.
+
 ## Getting the Flag's name
 You can use the `getName()` function to achieve this. E.g.:
 
