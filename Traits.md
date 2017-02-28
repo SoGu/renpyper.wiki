@@ -90,7 +90,7 @@ If a linear approach is not the perfect solution for your system, then you may c
         def incdecLinear(var, val, top, bottom):
             return var + val
 
-The `val` variable is the current value of the Trait, the `var` variable is the value for incrementing the Trait.
+The `val` variable is the current value of the Trait, the `var` variable is the value for incrementing the Trait. `top` is the top value and `bottom` is the bottom value of that trait.
 
 You may want to write your own function that converges towards the top and bottom values, making changes in the middle of the range bigger and changes on the edges smaller.
 
