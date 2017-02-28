@@ -8,7 +8,7 @@ The project is implemented as a small set of python files that have to be import
 
 Everything that renpyper offers can also be achieved with Ren'Py itself, however, renpyper tries to add a set of tools and a data structure to deal with this specific need in a more convenient way.
 
-A small tutorial will follow.
+There is a small [[Tutorial|Tutorial]] available.
 
 If you want to have a closer look into the renpyper API, please consult the [[Documentation|Documentation]].
 
