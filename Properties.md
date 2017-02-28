@@ -48,3 +48,6 @@ For example, if Larry would have a haircut you could do:
 
     $ larry.prop('hair').set('short')
 
+A RenpyperCharacter adds a shortcut to achieve the same thing by providing the `setProperty()` function. The following line is equivalent to the line above:
+
+    $ larry.setProperty('hair', 'short')
