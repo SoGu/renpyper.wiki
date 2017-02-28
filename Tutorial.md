@@ -118,7 +118,7 @@ And on the other hand, the story should change your characters, especially in re
 		    lionel.incTrait('friendlyness', 1)
 			christiano.incTrait('friendlyness', 1)
 			xavi.incTrait('friendlyness', 1)
-			player.incMood('fitness', 30)
+			player.incMood('fitness', -30)
 			
 If a game lasts long enough, a player can experience completely different game every time she plays.
 
