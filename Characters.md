@@ -156,3 +156,21 @@ For example:
 For getting a reference to the goal object, use `goal()`.
 
     $ montysTeacherGoal = monty.goal('become teacher')
+
+## Creating a random character
+If you want to create a character completely at random, you can use the RenpyperCharacter's `randomize()` function.
+
+For a later release there is an advanced version of this randomization algorithm planned that also takes correlation between entities in account - up until now, a character is only created completely at random.
+
+Parameters:
+- `allowedProperties` (required): This is a dictionary of Python lists. There must be one dictionary entry for every property that the character has. Every entry should be a list of all possible values of that property.
+
+An example random character can be created like this:
+
+    python:
+        allowedProperties['eye color'] = ['black', 'blue', 'brown', 'green']
+        allowedProperties['hair'] = ['long', 'short', 'very short', 'very long']
+        randomChar = RenpyperCharacter(name = 'Random Character')
+        randomChar.randomize(allowedProperties)
+
+Now, all parts of the character model are randomized. However, goals can not be randomized at the moment and would have to be added manually.
