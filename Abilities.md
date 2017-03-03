@@ -103,11 +103,7 @@ Parameters:
 A RenpyperCharacter adds a shortcut to get and set the talent value with its `setTalent()` and `getTalent()` functions.
 
 ### Writing a custom influence function
-If you want to write your own custom influence function, you have to give your Abilities the name to a RenpyperCharacter so it can find this character in the `global_characters` dictionary. This is because if you want to make an Ability depend on other personality aspects of that character, the Ability has to know to which character it belongs. This may look like this:
-
-    $ perry.ab('volleyball').setKey(perry.getName())
-
-The result of an influence function is added to the raw value of the Ability, so it should return a positive value of the sum of all influences make the Ability greater, and a negative number otherwise.
+If an ability should not only depend on the raw skill but also on other factors (like the person's height for basketball players) you can encode that with an influence function.
 
 An example influence function that encodes that taller people are better at playing basketball could look like:
 
