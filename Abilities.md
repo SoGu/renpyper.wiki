@@ -81,14 +81,13 @@ Use the functions `topName()` or `getTopName()` for retrieving the topName and `
 If a linear approach is not the perfect solution or you want to customize how learning works more, then you may consider writing your own increment function. The custom (linear) increment implementation for Abilities looks like:
 
     python:
-        def incdecLinearAbility(current, toLearn, talent, base):
-            return math.floor(current + toLearn * (talent + base))
+        def incdecLinearAbility(current, toLearn, learnRate):
+            return math.floor(current + toLearn * learnRate)
 
 The parameters this function must take:
 - `current`: Is the current _raw_ value of the ability.
 - `toLearn`: Is the effectiveness of the learning experience. The higher, the more effective was the learning (thus the more the Ability will increase).
-- `talent`: The higher the talent, the faster this character learns.
-- `base`: The higher the base number, the faster this ability is learned. Should almost always be added to `talent` so these two numbers can form some kind of learning speed.
+- `learnRate`: Is `talent + base`. Is the value how fast a character learns this ability. The higher this number, the higher the learning rate.
 
 ### Setting and getting `base` and `talent` values
 To get the `base` value, use `getBase()`.
