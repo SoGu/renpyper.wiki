@@ -67,8 +67,8 @@ Because we write about a football team, we have to know how well they play footb
 Now that we have established a (very simple) personality model, we can define our characters. For this, we use RenpyperCharacter objects. Here, we do not need to put the characters into a global list, because renpyper does this automatically.
 
     python:
-	    lionel = RenpyperCharacter(name = 'Lionel', col = "#0044ff")
-		christiano = RenpyperCharacter(name = 'Christiano', col = "#99ff55")
+        lionel = RenpyperCharacter(name = 'Lionel', col = "#0044ff")
+        christiano = RenpyperCharacter(name = 'Christiano', col = "#99ff55")
         xavi = RenpyperCharacter(name = 'Xavi', col = "#dedbef")
 		
 You can build a lot more characters like this.
