@@ -76,17 +76,17 @@ You can build a lot more characters like this.
 Now we have to give those characters their personality. We have to "initialize" them. All the characters automatically got all the personality aspects that we have defined earlier.
 
     python:
-	    lionel.setTrait('friendlyness', 88)
-		lionel.setTrait('teamworker', 91)
-		lionel.setTrait('determination', 76)
-		lionel.setTrait('patience', 63)
+        lionel.setTrait('friendlyness', 88)
+        lionel.setTrait('teamworker', 91)
+        lionel.setTrait('determination', 76)
+        lionel.setTrait('patience', 63)
 		
-		lionel.setProperty('nickname', 'La Pulga')
+        lionel.setProperty('nickname', 'La Pulga')
 		
-		lionel.setMood('fitness', 795)
+        lionel.setMood('fitness', 795)
 		
-		lionel.setTalent('football', 1.4) # determines how fast lionel learns football skills,  belongs to the ability
-		lionel.setAbility('football', 92)
+        lionel.setTalent('football', 1.4) # determines how fast lionel learns football skills,  belongs to the ability
+        lionel.setAbility('football', 92)
 		
 Now just do this for all characters and you are ready to go. From here on it's all about the game.
 
@@ -98,27 +98,27 @@ You will have to write a lot more text than the reader will see in the end, but 
 If your main character talks to a teammate, his answer may be dependent on his friendlyness trait. This could look like this:
 
     if christiano.getTrait('friendlyness') > 80:
-	    christiano "Well, I don't think this was your best game, but especially in the second half you had some really good moments."
-	else if christiano.getTrait('friendlyness') > 40:
-	    christiano "Hmm, I'm a bit upset. You should really play better next time."
-	else:
-	    christiano "You bastard. That game was crap. I hope the coach won't let you play next time."
+        christiano "Well, I don't think this was your best game, but especially in the second half you had some really good moments."
+        else if christiano.getTrait('friendlyness') > 40:
+            christiano "Hmm, I'm a bit upset. You should really play better next time."
+        else:
+            christiano "You bastard. That game was crap. I hope the coach won't let you play next time."
 		
 And on the other hand, the story should change your characters, especially in regards to the player's decisions. This could look like:
 
     coach "Today is an endurance session. Run 50 laps around the pit."
     menu:
-	    "How hard should I run, I wonder."
+        "How hard should I run, I wonder."
 		
-		"Give it everything.":
-		    player.learn('football', 1)
-			player.incTrait('determination', 1)
-			player.incMood('fitness', -100)
-		"Take it easy and talk to the others while running.":
-		    lionel.incTrait('friendlyness', 1)
-			christiano.incTrait('friendlyness', 1)
-			xavi.incTrait('friendlyness', 1)
-			player.incMood('fitness', -30)
+        "Give it everything.":
+            player.learn('football', 1)
+            player.incTrait('determination', 1)
+            player.incMood('fitness', -100)
+        "Take it easy and talk to the others while running.":
+            lionel.incTrait('friendlyness', 1)
+            christiano.incTrait('friendlyness', 1)
+            xavi.incTrait('friendlyness', 1)
+            player.incMood('fitness', -30)
 			
 If a game lasts long enough, a player can experience completely different game every time she plays.
 
